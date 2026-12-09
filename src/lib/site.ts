@@ -8,8 +8,12 @@ export const site = {
   description:
     'Servicecore hizmet yönetimi platformunun teknisyen, kullanıcı ve ' +
     'yönetici kılavuzları, entegrasyon ve kurulum dokümanları ile eğitim videoları.',
-  /** Üretim adresi — Vercel dağıtımından sonra gerekirse güncelleyin. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://docs.servicecore.app',
+  /**
+   * Üretim adresi. Site haritası, robots.txt, kanonik adres ve paylaşım
+   * resmi buradan üretilir. Eski adres (docs.servicecore.app) artık bu
+   * siteyi göstermiyor; ona dönülürse Google çalışmayan adresleri tarar.
+   */
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://doc.servicecore.com.tr',
   locale: 'tr_TR',
   links: {
     app: 'https://servicecore.app/',

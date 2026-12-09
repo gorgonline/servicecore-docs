@@ -24,7 +24,7 @@ const LIMIT = Number(process.argv[2] ?? 90);
  * Adres src/lib/site.ts ile aynı kaynaktan gelsin diye ortam değişkeni de
  * okunuyor.
  */
-const BASE = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://docs.servicecore.app').replace(/\/$/, '');
+const BASE = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://doc.servicecore.com.tr').replace(/\/$/, '');
 
 /** Uzun tabloyu kimse okumaz; sahip başına gösterilecek en fazla satır. */
 const GRUP_KESIM = 25;
