@@ -23,6 +23,11 @@ export const metadata: Metadata = {
   },
   description: site.description,
   applicationName: site.name,
+  // Google Search Console: sitenin sahibi olduğumuzu bu etiket kanıtlar.
+  // Silinirse Search Console sahipliği düşer.
+  verification: {
+    google: 'xsgWKSSizJa76lnGoEdr2aOBSHkpnqylJ434m0wHycE',
+  },
   openGraph: {
     type: 'website',
     locale: site.locale,
