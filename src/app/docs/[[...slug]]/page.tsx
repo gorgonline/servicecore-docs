@@ -82,6 +82,11 @@ export async function generateMetadata(props: PageProps<'/docs/[[...slug]]'>): P
   return {
     title: page.data.title,
     description: page.data.description,
+    // Site birden çok adresten açılıyor (servicecore-docs.vercel.app gibi).
+    // Kanonik adres Google'a asıl adresi söyler; metadataBase ile tamamlanır.
+    alternates: {
+      canonical: page.url,
+    },
     openGraph: {
       images: getPageImage(page).url,
     },
